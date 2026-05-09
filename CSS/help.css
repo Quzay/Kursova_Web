@@ -1,0 +1,612 @@
+/* help.css — стилі для сторінки стилів плавання */
+
+/* ══════════════════════════════════════════
+   HERO
+══════════════════════════════════════════ */
+
+.help-hero {
+    background: linear-gradient(135deg, #0D2D3A 0%, #1A4A5E 100%);
+    padding: 56px 48px 0;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.help-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 40px;
+}
+
+.help-hero h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.help-hero p {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 15px;
+    max-width: 480px;
+}
+
+.help-hero-waves {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    z-index: 0;
+}
+
+.help-hero-waves svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* ══════════════════════════════════════════
+   ВИБІР СТИЛЮ
+══════════════════════════════════════════ */
+
+.style-picker {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid #e5e7eb;
+    background: #ffffff;
+    position: sticky;
+    top: 64px;
+    z-index: 50;
+}
+
+.style-pick-btn {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 18px 12px 16px;
+    background: none;
+    border: none;
+    border-right: 1px solid #e5e7eb;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    transition: background 0.2s;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+.style-pick-btn .pick-name, .style-pick-btn .pick-emoji,.style-pick-btn .pick-accent {
+    transition: all 0.5s ease;
+}
+.style-pick-btn:last-child {
+    border-right: none;
+}
+
+.style-pick-btn:hover {
+    background: #f9fafb;
+}
+
+.style-pick-btn.active {
+    background: #f5f7f9;
+}
+
+.style-pick-btn i {
+    font-size: 20px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+}
+
+
+.style-pick-btn.active[data-style="freestyle"] i { color: #1BADE4; }
+.style-pick-btn.active[data-style="butterfly"] i { color: #ef4444; }
+.style-pick-btn.active[data-style="breaststroke"] i { color: #22c55e; }
+.style-pick-btn.active[data-style="backstroke"] i { color: #8b5cf6; }
+
+
+.style-pick-btn:hover i {
+    transform: scale(1.2);
+}
+
+.pick-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.style-pick-btn.active .pick-accent,
+.style-pick-btn:hover .pick-accent {
+    opacity: 1;
+}
+
+.freestyle-accent   { background: #1BADE4; }
+.butterfly-accent   { background: #ef4444; }
+.breaststroke-accent { background: #22c55e; }
+.backstroke-accent  { background: #8b5cf6; }
+
+.pick-emoji {
+    font-size: 22px;
+    line-height: 1;
+    margin-bottom: 2px;
+}
+
+.pick-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1;
+}
+
+.pick-sub {
+    font-size: 11px;
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+.style-pick-btn.active .pick-name {
+    color: #1BADE4;
+}
+
+.style-pick-btn[data-style="butterfly"].active .pick-name  { color: #ef4444; }
+.style-pick-btn[data-style="breaststroke"].active .pick-name { color: #22c55e; }
+.style-pick-btn[data-style="backstroke"].active .pick-name { color: #8b5cf6; }
+
+/* ══════════════════════════════════════════
+   МАКЕТ: САЙДБАР + КОНТЕНТ
+══════════════════════════════════════════ */
+
+.help-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 32px;
+    padding: 40px 48px;
+}
+
+.help-sidebar-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 0 14px;
+    margin-bottom: 8px;
+}
+
+.help-cat {
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b7280;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    margin-bottom: 2px;
+}
+
+.help-cat:hover,
+.help-cat.active {
+    background: #E8F7FD;
+    color: #1BADE4;
+    font-weight: 600;
+}
+
+/* ══════════════════════════════════════════
+   ДЕТАЛЬ СТИЛЮ
+══════════════════════════════════════════ */
+
+/* Header */
+.sd-header {
+    border-radius: 16px;
+    padding: 28px 28px 24px;
+    margin-bottom: 28px;
+    color: #ffffff;
+}
+
+.sd-header-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.sd-title {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.sd-subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 14px;
+}
+
+.sd-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.style-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.18);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Stats */
+.sd-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgba(0,0,0,0.18);
+    border-radius: 12px;
+    padding: 16px 20px;
+    min-width: 180px;
+}
+
+.sd-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.sd-stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.75);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.stat-dots {
+    display: flex;
+    gap: 6px;
+    background: rgba(0, 0, 0, 0.2); /* Темна підкладка, щоб біле виділялося */
+    padding: 4px 8px;
+    border-radius: 20px;
+    align-items: center;
+}
+
+/* Самі точки */
+.stat-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25); /* Порожня точка */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* Заповнена точка */
+.stat-dot.filled {
+    background: #ffffff !important; /* Завжди яскраво-біла */
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5); /* Ефект світіння */
+    border: none;
+}
+
+/* Body */
+.sd-body {
+    background: #ffffff;
+}
+
+.sd-description {
+    font-size: 15px;
+    color: #374151;
+    line-height: 1.75;
+    margin-bottom: 32px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border-left: 3px solid #e5e7eb;
+}
+
+.sd-section {
+    margin-bottom: 32px;
+}
+
+.sd-section-title {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+/* Кроки техніки */
+.technique-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tech-step {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.tech-step:hover {
+    border-color: #d1d5db;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.tech-step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.tech-step-content h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #111827;
+}
+
+.tech-step-content p {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.65;
+}
+
+/* Фото техніки */
+.technique-photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.tech-photo {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1.5px solid #e5e7eb;
+}
+
+.tech-photo img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.tech-photo:hover img {
+    transform: scale(1.04);
+}
+
+.tech-photo p {
+    font-size: 12px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 12px;
+    text-align: center;
+    background: #f9fafb;
+}
+
+/* Помилки */
+.mistakes-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.mistake-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+    background: #fff5f5;
+    border: 1.5px solid #fee2e2;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.5;
+}
+
+.mistake-icon {
+    font-weight: 800;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+/* ══════════════════════════════════════════
+   ЗАГОЛОВКИ СЕКЦІЙ
+══════════════════════════════════════════ */
+
+.help-section-title {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.help-section-sub {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* ══════════════════════════════════════════
+   FAQ
+══════════════════════════════════════════ */
+
+.accordion {
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.acc-item {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.acc-item:last-child {
+    border-bottom: none;
+}
+
+.acc-head {
+    padding: 16px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+}
+
+.acc-head:hover {
+    background: #f5f7f9;
+}
+
+.acc-body {
+    padding: 0 20px 16px;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.7;
+    display: none;
+}
+
+.acc-body.open {
+    display: block;
+}
+
+/* ══════════════════════════════════════════
+   ПЛАНШЕТ — до 1024px
+══════════════════════════════════════════ */
+
+@media (max-width: 1024px) {
+    .help-layout {
+        padding: 24px;
+        gap: 20px;
+    }
+
+    .technique-photos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mistakes-list {
+        grid-template-columns: 1fr;
+    }
+
+    .sd-stats {
+        min-width: 160px;
+    }
+}
+
+/* ══════════════════════════════════════════
+   МОБІЛЬНИЙ — до 768px
+══════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+    .help-hero {
+        padding: 36px 16px 0;
+    }
+
+    .help-hero h1 {
+        font-size: 26px;
+    }
+
+    .style-picker {
+        top: 56px;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .style-pick-btn {
+        padding: 14px 6px 12px;
+    }
+
+    .pick-emoji {
+        font-size: 18px;
+    }
+
+    .pick-name {
+        font-size: 11px;
+    }
+
+    .pick-sub {
+        display: none;
+    }
+
+    .help-layout {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 0;
+    }
+
+    .help-sidebar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 24px;
+    }
+
+    .help-sidebar-title {
+        width: 100%;
+        margin-bottom: 4px;
+    }
+
+    .help-cat {
+        padding: 7px 12px;
+        font-size: 13px;
+        border: 1px solid #e5e7eb;
+        background: #f9fafb;
+    }
+
+    .sd-header-inner {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .sd-stats {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 14px 16px;
+    }
+
+    .sd-stat {
+        flex: 1;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        min-width: 100px;
+    }
+
+    .technique-photos {
+        grid-template-columns: 1fr;
+    }
+
+    .tech-photo img {
+        height: 200px;
+    }
+
+    .mistakes-list {
+        grid-template-columns: 1fr;
+    }
+}

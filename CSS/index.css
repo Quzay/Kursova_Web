@@ -1,0 +1,350 @@
+/* index.css — стилі тільки для головної сторінки */
+
+/* ── Hero ── */
+
+.hero {
+    position: relative;
+    height: 480px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #0a2233 0%, #0e3a52 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://images.unsplash.com/photo-1530549387789-4c1017266635?w=1400&q=80') center / cover;
+    opacity: 0.4;
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 24px;
+}
+
+.hero-brand {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1BADE4;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-sub {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.75);
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* ── Картки можливостей ── */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+    margin-bottom: 16px;
+}
+
+.feature-icon img {
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.feature-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+/* ── Секція "Як це працює" ── */
+
+.path-scene {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    min-height: 500px;
+}
+
+#roadSvg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.path-card {
+    position: absolute; 
+    background: white;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    width: 220px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s, transform 0.5s;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.path-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.path-card h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #1BADE4;
+}
+
+.path-card p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.path-card-icon {
+    font-size: 20px;
+    color: #1BADE4;
+    margin-bottom: 8px;
+}
+
+/* На маленьких екранах SVG краще приховати і показати список */
+@media (max-width: 768px) {
+    
+}
+
+/* ── Лідерборд-превью ── */
+
+.lb-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.lb-table th {
+    text-align: left;
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+    padding: 10px 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.lb-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 15px;
+}
+
+.lb-table tr:last-child td {
+    border-bottom: none;
+}
+
+.lb-table td:first-child {
+    font-weight: 700;
+}
+
+.lb-center {
+    text-align: center;
+    margin-top: 24px;
+}
+
+.btn-lb {
+    padding: 12px 32px;
+    border-radius: 24px;
+    border: none;
+    background: #1BADE4;
+    color: #ffffff;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s;
+}
+
+.btn-lb:hover {
+    background: #0E90C5;
+}
+
+/* Стилі для покращеної таблиці */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.rank {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    border-radius: 6px;
+    background: #f3f4f6;
+}
+
+.rank-1 { background: #fff7ed; color: #ea580c; border: 1px solid #fdba74; }
+.rank-2 { background: #f8fafc; color: #475569; border: 1px solid #cbd5e1; }
+.rank-3 { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+.trend {
+    font-size: 10px;
+    margin-left: 4px;
+}
+.trend.up { color: #22c55e; }
+.trend.down { color: #dc2626; }
+
+.score-cell {
+    font-weight: 600;
+    color: #1BADE4;
+}
+
+/* ============================================================
+   ПЛАНШЕТ — до 1024px
+   ============================================================ */
+
+@media (max-width: 1024px) {
+    .how-section {
+        padding: 48px 24px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+    }
+}
+
+/* ============================================================
+   МОБІЛЬНИЙ — до 768px
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .hero {
+        height: 340px;
+    }
+
+    .hero-brand {
+        font-size: 26px;
+        margin-bottom: 8px;
+    }
+
+    .hero-title {
+        font-size: 17px;
+        margin-bottom: 8px;
+    }
+
+    .hero-sub {
+        font-size: 13px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .feature-card {
+        padding: 20px 16px;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        gap: 16px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon {
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .feature-icon img {
+        width: 48px !important;
+    }
+
+    .path-scene {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    #roadSvg { display: none; }
+    .path-card {
+        position: static;
+        width: 100%;
+        opacity: 1;
+        transform: none;
+    }
+
+    .lb-table th,
+    .lb-table td {
+        padding: 10px 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 280px;
+    }
+
+    .hero-brand {
+        font-size: 22px;
+    }
+
+    .hero-title {
+        font-size: 15px;
+    }
+}

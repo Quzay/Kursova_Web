@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveTrack — Головна</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav>
+        <a class="nav-logo" href="index.html">
+            <img src="../images/Ласт_icon.svg" alt="WaveTrack Logo" class="nav-icon">
+            <img src="../images/Ласт_text.svg" alt="WaveTrack" class="nav-text">
+        </a>
+        <div class="nav-links">
+            <a href="competitions.html">Змагання</a>
+            <a href="help.html">Допомога</a>
+            <a href="leaderboard.html">Таблиця лідерів</a>
+            <a href="profile.html">Профіль</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+        <!-- ГАМБУРГЕР -->
+        <button class="nav-burger" id="navBurger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- МОБІЛЬНЕ МЕНЮ -->
+    <div class="nav-mobile-menu" id="navMobileMenu">
+        <a href="index.html" class="active">Головна</a>
+        <a href="competitions.html">Змагання</a>
+        <a href="help.html">Допомога</a>
+        <a href="leaderboard.html">Таблиця лідерів</a>
+        <a href="profile.html">Профіль</a>
+        <div class="mobile-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+    </div>
+
+
+    <!-- HERO -->
+    <div class="hero">
+        <div class="hero-bg-img"></div>
+        <div class="hero-content">
+            <div class="hero-brand">WaveTrack</div>
+            <div class="hero-title">Відстежуй свої тренування. Змагайся. Прогресуй.</div>
+            <div class="hero-sub">
+                Платформа для плавців, які хочуть бачити прогрес і змагатися онлайн.
+            </div>
+        </div>
+    </div>
+
+    <!-- МОЖЛИВОСТІ ПЛАТФОРМИ -->
+    <div class="section">
+        <div class="section-title">Можливості платформи</div>
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon"><img src="../images/index-feature-Dumbbell.svg" alt="Відстеження тренувань" width="80px"></div>
+                <h3>Відстеження тренувань</h3>
+                <p>Записуй дистанцію, стиль, час та аналізуй свої результати</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon"><img src="../images/index-feature-graph.svg" alt="Відстеження тренувань" width="60px"></div>
+                <h3>Аналітика прогресу</h3>
+                <p>Переглядай графіки, середній темп і статистику за периоди.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon"><img src="../images/index-feature-cup.svg" alt="Відстеження тренувань" width="60px"></div>
+                <h3>Онлайн-змагання</h3>
+                <p>Бери участь у челенджах та змагайся з іншими плавцями.</p>
+            </div>
+
+        </div>
+    </div>
+    <!-- ШЛЯХ У ПЛАТФОРМУ -->
+    <section class="section how-section" id="howSection">
+        <div class="section-title">Твій шлях у WaveTrack</div>
+        <div class="path-scene" id="pathScene">
+            <svg id="roadSvg" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid meet">
+                <path class="road-bg" d="M200,0 C50,150 350,150 200,300 C50,450 350,450 200,600" fill="none" stroke="#e5e7eb" stroke-width="8" stroke-linecap="round" />
+                <path id="roadProgress" d="M200,0 C50,150 350,150 200,300 C50,450 350,450 200,600" fill="none" stroke="#1BADE4" stroke-width="8" stroke-linecap="round" stroke-dasharray="0 2000" />
+                <path id="trackPath" d="M200,0 C50,150 350,150 200,300 C50,450 350,450 200,600" fill="none" stroke="none" />
+
+                <g id="swimDot" transform="translate(200, 0)">
+                    <circle cx="0" cy="0" r="12" fill="#1BADE4" />
+                    <circle cx="0" cy="0" r="6" fill="white" />
+                </g>
+            </svg>
+
+            <div class="path-card right" id="pathCard0">
+                <div class="path-card-icon"><i class="fas fa-user-plus"></i></div>
+                <h3>Реєстрація</h3>
+                <p>Створи профіль за 10 секунд.</p>
+                <p>Обери свій басейн та приєднуйся до спільноти однодумців</p>
+            </div>
+            <div class="path-card left" id="pathCard1">
+                <div class="path-card-icon"><i class="fas fa-dumbbell"></i></div>
+                <h3>Тренування</h3>
+                <p>Записуй дистанцію та стиль</p>
+                <p>Перетворюй кожний метр у басейні на бали досвіду для свого профілю.</p>
+            </div>
+            <div class="path-card right" id="pathCard2">
+                <div class="path-card-icon"><i class="fas fa-trophy"></i></div>
+                <h3>Топ-1</h3>
+                <p>Стань легендою басейну.</p>
+                <p>Відкривай ексклюзивні досягнення та отримуй значки, які побачать усі учасники.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЛІДЕРБОРД ПРЕВЬЮ -->
+    <div class="section">
+        <div class="section-title">Лідерборд</div>
+        <table class="lb-table">
+            <thead>
+                <tr>
+                    <th>Місце</th>
+                    <th>Користувач</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="rank rank-1">1</span></td>
+                    <td class="user-cell">
+                        <div class="user-avatar" style="background: #FFD700;">D</div>
+                        <span>Danylo</span>
+                    </td>
+                    <td class="score-cell">940 <span class="trend up">▲</span></td>
+                </tr>
+                <tr>
+                    <td><span class="rank rank-2">2</span></td>
+                    <td class="user-cell">
+                        <div class="user-avatar" style="background: #C0C0C0;">A</div>
+                        <span>Andrii</span>
+                    </td>
+                    <td class="score-cell">874 <span class="trend down">▼</span></td>
+                </tr>
+                <tr>
+                    <td><span class="rank rank-3">3</span></td>
+                    <td class="user-cell">
+                        <div class="user-avatar" style="background: #CD7F32;">I</div>
+                        <span>Ihor</span>
+                    </td>
+                    <td class="score-cell">740 <span class="trend up">▲</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="lb-center">
+            <a class="btn-lb" href="leaderboard.html">Переглянути повний</a>
+        </div>
+    </div>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Про платформу</h4>
+                <p>WaveTrack — платформа для відстеження тренувань і онлайн-змагань серед плавців.</p>
+                <p class="footer-copy">© 2026 WaveTrack</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навігація</h4>
+                <a href="index.html">Головна</a>
+                <a href="competitions.html">Змагання</a>
+                <a href="leaderboard.html">Лідерборд</a>
+                <a href="help.html">Допомога</a>
+            </div>
+            <div class="footer-col">
+                <h4>Користувачу</h4>
+                <a href="#">Вхід</a>
+                <a href="#">Реєстрація</a>
+                <a href="profile.html">Профіль</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <a href="/cdn-cgi/l/email-protection#d0b9beb6bf90a7b1a6b5a4a2b1b3bbfea5b1"><span class="__cf_email__" data-cfemail="ec85828a83ac9b8d9a89989e8d8f87c2998d">[email&#160;protected]</span></a>
+                <a href="#">Telegram</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+    const navBurger = document.getElementById('navBurger');
+    const navMobileMenu = document.getElementById('navMobileMenu');
+
+    navBurger.addEventListener('click', () => {
+        navMobileMenu.classList.toggle('open');
+        navBurger.classList.toggle('active');
+    });
+    const mobileLinks = navMobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navMobileMenu.classList.remove('open');
+            navBurger.classList.remove('active');
+        });
+    });
+    const observerOptions = {
+        threshold: 0.5 
+    };
+
+    (function () {
+        const section   = document.getElementById('howSection');
+        const trackPath = document.getElementById('trackPath');
+        const swimDot   = document.getElementById('swimDot');
+        const roadProg  = document.getElementById('roadProgress');
+        const scene     = document.getElementById('pathScene');
+        
+        const cards = [
+            document.getElementById('pathCard0'),
+            document.getElementById('pathCard1'),
+            document.getElementById('pathCard2')
+        ];
+
+        // Нові точки прив'язки: vx - це x у viewBox, vy - це y.
+        // Остання точка vy: 520 (замість самого низу 600), щоб картку було видно
+        const CARD_ANCHORS = [
+            { vx: 200, vy: 50,  side: 'right' },
+            { vx: 180, vy: 280, side: 'left'  },
+            { vx: 200, vy: 520, side: 'right' } 
+        ];
+
+        function update() {
+            if (!trackPath || !section) return;
+
+            const totalLen = trackPath.getTotalLength();
+            const rect = section.getBoundingClientRect();
+            const wh = window.innerHeight;
+            // Налаштування швидкості заповнення:   
+            // рух починається, коли секція на 90% в екрані, і закінчується на 10%
+            let t = (wh * 0.9 - rect.top) / (rect.height + wh * 0.2);
+            t = Math.max(0, Math.min(1, t));
+            const dist = t * totalLen;
+            const pt = trackPath.getPointAtLength(dist);
+            swimDot.setAttribute('transform', `translate(${pt.x}, ${pt.y})`);
+            roadProg.setAttribute('stroke-dasharray', `${dist} ${totalLen}`);
+
+            const svgEl = document.getElementById('roadSvg');
+            const svgRect = svgEl.getBoundingClientRect();
+            const sceneRect = scene.getBoundingClientRect();
+
+            // Тепер ділимо на 400 і 600 (відповідно до нового viewBox)
+            const scaleX = svgRect.width / 400;
+            const scaleY = svgRect.height / 600;
+            const offsetX = svgRect.left - sceneRect.left;
+            const offsetY = svgRect.top - sceneRect.top;
+
+            cards.forEach((card, i) => {
+                const anchor = CARD_ANCHORS[i];
+                const px = anchor.vx * scaleX + offsetX;
+                const py = anchor.vy * scaleY + offsetY;
+
+                card.style.top = (py - card.offsetHeight / 2) + 'px';
+                
+                if (anchor.side === 'right') {
+                    card.style.left = (px + 40) + 'px';
+                    card.style.right = 'auto';
+                } else {
+                    card.style.right = (sceneRect.width - px + 40) + 'px';
+                    card.style.left = 'auto';
+                }
+                // Картки з'являються трохи раніше для плавності
+                const activationT = i === 0 ? 0.05 : (i === 1 ? 0.4 : 0.8);
+                if (t >= activationT) {
+                    card.classList.add('visible');
+                } else {
+                    card.classList.remove('visible');
+                }
+            });
+        }
+        window.addEventListener('scroll', () => requestAnimationFrame(update));
+        window.addEventListener('resize', update);
+        window.addEventListener('load', update);
+        setTimeout(update, 200);
+    })();
+
+    </script>
+</body>
+

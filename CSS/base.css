@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    color: #1a1a1a;
+    background: #ffffff;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ── Навігація ── */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 48px;
+    height: 64px;
+    border-bottom: 1px solid #e5e7eb;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.nav-text {
+    width: 200px;
+    height: 36px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #E8F7FD;
+    color: #1BADE4;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* ── Кнопки ── */
+
+.btn-outline {
+    padding: 8px 20px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    background: #ffffff;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: all 0.2s;
+}
+
+.btn-outline:hover {
+    border-color: #1BADE4;
+    color: #1BADE4;
+}
+
+.btn-primary {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #1BADE4;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background: #0E90C5;
+}
+
+/* ── Спільні секції ── */
+
+.section {
+    padding: 64px 48px;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+/* ── Футер ── */
+
+footer {
+    background: #1A3D4F;
+    color: rgba(255, 255, 255, 0.8);
+    padding: 48px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.footer-col p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 2;
+}
+
+.footer-col a {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 2;
+    text-decoration: none;
+    display: block;
+}
+
+.footer-col a:hover {
+    color: #ffffff;
+}
+
+.footer-copy {
+    margin-top: 12px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 20px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+/* ── Гамбургер-кнопка ── */
+
+.nav-burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.nav-burger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #1a1a1a;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+.nav-burger.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.nav-burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-burger.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ── Мобільне меню ── */
+
+.nav-mobile-menu {
+    display: none;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 16px 20px;
+    z-index: 99;
+    flex-direction: column;
+    gap: 4px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.nav-mobile-menu.open {
+    display: flex;
+}
+
+.nav-mobile-menu a {
+    text-decoration: none;
+    color: #1a1a1a;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.nav-mobile-menu a:hover,
+.nav-mobile-menu a.active {
+    background: #E8F7FD;
+    color: #1BADE4;
+}
+
+.nav-mobile-menu .mobile-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.nav-mobile-menu .mobile-actions .btn-outline,
+.nav-mobile-menu .mobile-actions .btn-primary {
+    flex: 1;
+    text-align: center;
+}
+
+/* ============================================================
+   ПЛАНШЕТ — до 1024px
+   ============================================================ */
+
+@media (max-width: 1024px) {
+    nav {
+        padding: 0 24px;
+    }
+
+    .section {
+        padding: 48px 24px;
+    }
+
+    footer {
+        padding: 32px 24px;
+    }
+}
+
+/* ============================================================
+   МОБІЛЬНИЙ — до 768px
+   ============================================================ */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 0 16px;
+        height: 56px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-actions {
+        display: none;
+    }
+
+    .nav-burger {
+        display: flex;
+    }
+
+    .nav-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .nav-text {
+        width: 140px;
+        height: 28px;
+    }
+
+    .nav-logo {
+        gap: 12px;
+    }
+
+    .section {
+        padding: 32px 16px;
+    }
+
+    .section-title {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    footer {
+        padding: 32px 16px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}

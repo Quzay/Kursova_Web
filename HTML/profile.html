@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveTrack — Профіль</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+    <link rel="stylesheet" href="../CSS/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav>
+        <a class="nav-logo" href="index.html">
+            <img src="../images/Ласт_icon.svg" alt="WaveTrack Logo" class="nav-icon">
+            <img src="../images/Ласт_text.svg" alt="WaveTrack" class="nav-text">
+        </a>
+        <div class="nav-links">
+            <a href="competitions.html">Змагання</a>
+            <a href="help.html">Допомога</a>
+            <a href="leaderboard.html">Таблиця лідерів</a>
+            <a href="profile.html" class="active">Профіль</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+        <!-- ГАМБУРГЕР -->
+        <button class="nav-burger" id="navBurger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- МОБІЛЬНЕ МЕНЮ -->
+    <div class="nav-mobile-menu" id="navMobileMenu">
+        <a href="index.html">Головна</a>
+        <a href="competitions.html">Змагання</a>
+        <a href="help.html">Допомога</a>
+        <a href="leaderboard.html">Таблиця лідерів</a>
+        <a href="profile.html" class="active">Профіль</a>
+        <div class="mobile-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+    </div>
+
+
+    <!-- МАКЕТ ПРОФІЛЮ -->
+    <div class="profile-layout">
+
+        <!-- САЙДБАР -->
+        <div class="profile-sidebar">
+            <div class="profile-card">
+                <div class="profile-cover"></div>
+                <div class="profile-info">
+                    <div class="avatar-wrap">
+                        <div class="avatar">DB</div>
+                    </div>
+                    <div class="profile-name">Danylo Bukharov</div>
+                    <div class="profile-sub"> Плавець · Lviv, UA</div>
+                    <button class="btn-edit">Редагувати профіль</button>
+                    <div class="profile-stats">
+                        <div class="p-stat">
+                            <div class="p-stat-val">1240</div>
+                            <div class="p-stat-label">Очки</div>
+                        </div>
+                        <div class="p-stat">
+                            <div class="p-stat-val">47</div>
+                            <div class="p-stat-label">Тренувань</div>
+                        </div>
+                        <div class="p-stat">
+                            <div class="p-stat-val">3</div>
+                            <div class="p-stat-label">Змагань</div>
+                        </div>
+                        <div class="p-stat">
+                            <div class="p-stat-val">#1</div>
+                            <div class="p-stat-label">Рейтинг</div>
+                        </div>
+                    </div>
+                    <div class="profile-badges">
+                        <div class="badge-pill"><i class="fa-solid fa-trophy"></i> Топ-1</div>
+                        <div class="badge-pill"><i class="fa-solid fa-bolt"></i> Спринт</div>
+                        <div class="badge-pill"><i class="fa-solid fa-fire"></i> 7 днів</div>
+                        <div class="badge-pill"><i class="fa-solid fa-water"></i> 1000м</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ОСНОВНИЙ КОНТЕНТ -->
+        <div class="profile-main">
+
+            <!-- Останні тренування -->
+            <div class="panel">
+                <h3>Останні тренування</h3>
+                <div class="activity-list">
+
+                    <div class="activity-item">
+                        <div class="activity-icon"><i class="fa-solid fa-swimmer"></i></div>
+                        <div class="activity-info">
+                            <h4>Вільний стиль</h4>
+                            <p>Сьогодні · 06:30</p>
+                        </div>
+                        <div class="activity-meta">
+                            <div class="dist">1500м</div>
+                            <div class="time">28:14</div>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon"><img src="../images/profile-butterfly.svg" alt="Батерфляй"></div>
+                        <div class="activity-info">
+                            <h4>Батерфляй</h4>
+                            <p>Вчора · 07:00</p>
+                        </div>
+                        <div class="activity-meta">
+                            <div class="dist">400м</div>
+                            <div class="time">08:42</div>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon"><span class="material-symbols-outlined">pool</span></div>
+                        <div class="activity-info">
+                            <h4>Брас</h4>
+                            <p>2 дні тому · 06:45</p>
+                        </div>
+                        <div class="activity-meta">
+                            <div class="dist">800м</div>
+                            <div class="time">18:30</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Цілі на місяць -->
+            <div class="panel">
+                <h3>Цілі на місяць</h3>
+                <div class="goals-grid">
+
+                    <div class="goal-item">
+                        <h4><i class="fa-solid fa-bullseye" style="color: #ff4d4d;"></i> Дистанція</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 72%;"></div>
+                        </div>
+                        <div class="goal-nums">
+                            <span>36км / 50км</span>
+                            <span>72%</span>
+                        </div>
+                    </div>
+
+                    <div class="goal-item">
+                        <h4><i class="fa-solid fa-stopwatch"></i> Час у воді</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                        <div class="goal-nums">
+                            <span>12год / 20год</span>
+                            <span>60%</span>
+                        </div>
+                    </div>
+
+                    <div class="goal-item">
+                        <h4><img src="../images/profile-calendar.svg" alt="Тренування" width="15px"> Тренувань</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%;"></div>
+                        </div>
+                        <div class="goal-nums">
+                            <span>17 / 20</span>
+                            <span>85%</span>
+                        </div>
+                    </div>
+
+                    <div class="goal-item">
+                        <h4><i class="fa-solid fa-trophy"></i> Змагань</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 33%;"></div>
+                        </div>
+                        <div class="goal-nums">
+                            <span>1 / 3</span>
+                            <span>33%</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Статистика по стилях -->
+            <div class="panel">
+                <h3>Статистика по стилях</h3>
+                <table class="stats-table">
+                    <thead>
+                        <tr>
+                            <th>Стиль</th>
+                            <th>Дистанція</th>
+                            <th>Кращий час / 100м</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="style-name"><i class="fa-solid fa-swimmer"></i> Вільний</td>
+                            <td>22 400м</td>
+                            <td class="best-time">1:42</td>
+                        </tr>
+                        <tr>
+                            <td class="style-name"><img src="../images/profile-butterfly.svg" alt="Батерфляй" width="20px"> Батерфляй</td>
+                            <td>8 200м</td>
+                            <td class="best-time">1:58</td>
+                        </tr>
+                        <tr>
+                            <td class="style-name"><span class="material-symbols-outlined">pool</span> Брас</td>
+                            <td>5 600м</td>
+                            <td class="best-time">2:10</td>
+                        </tr>
+                        <tr>
+                            <td class="style-name"><i class="fa-solid fa-swimmer"></i> Спина</td>
+                            <td>4 100м</td>
+                            <td class="best-time">1:55</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Про платформу</h4>
+                <p>WaveTrack — платформа для плавців.</p>
+                <p class="footer-copy">© 2026 WaveTrack</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навігація</h4>
+                <a href="index.html">Головна</a>
+                <a href="competitions.html">Змагання</a>
+                <a href="leaderboard.html">Лідерборд</a>
+                <a href="help.html">Допомога</a>
+            </div>
+            <div class="footer-col">
+                <h4>Користувачу</h4>
+                <a href="#">Вхід</a>
+                <a href="#">Реєстрація</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <a href="/cdn-cgi/l/email-protection#741d1a121b3403150211000615171f5a0115"><span class="__cf_email__" data-cfemail="c5acaba3aa85b2a4b3a0b1b7a4a6aeebb0a4">[email&#160;protected]</span></a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+    const navBurger = document.getElementById('navBurger');
+    const navMobileMenu = document.getElementById('navMobileMenu');
+
+    navBurger.addEventListener('click', () => {
+        navMobileMenu.classList.toggle('open');
+        navBurger.classList.toggle('active');
+    });
+    const mobileLinks = navMobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navMobileMenu.classList.remove('open');
+            navBurger.classList.remove('active');
+        });
+    });
+    </script>
+</body>

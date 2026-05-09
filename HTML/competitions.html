@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveTrack — Змагання</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+    <link rel="stylesheet" href="../CSS/competitions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav>
+        <a class="nav-logo" href="index.html">
+            <img src="../images/Ласт_icon.svg" alt="WaveTrack Logo" class="nav-icon">
+            <img src="../images/Ласт_text.svg" alt="WaveTrack" class="nav-text">
+        </a>
+        <div class="nav-links">
+            <a href="competitions.html" class="active">Змагання</a>
+            <a href="help.html">Допомога</a>
+            <a href="leaderboard.html">Таблиця лідерів</a>
+            <a href="profile.html">Профіль</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+        <!-- ГАМБУРГЕР -->
+        <button class="nav-burger" id="navBurger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- МОБІЛЬНЕ МЕНЮ -->
+    <div class="nav-mobile-menu" id="navMobileMenu">
+        <a href="index.html">Головна</a>
+        <a href="competitions.html" class="active">Змагання</a>
+        <a href="help.html">Допомога</a>
+        <a href="leaderboard.html">Таблиця лідерів</a>
+        <a href="profile.html">Профіль</a>
+        <div class="mobile-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+    </div>
+
+
+    <!-- HERO -->
+    <div class="comp-hero">
+        <h1>Змагання</h1>
+        <p>
+            Беріть участь у онлайн-челенджах, встановлюйте рекорди
+            та змагайтесь з плавцями з усієї України.
+        </p>
+    </div>
+
+    <!-- ФІЛЬТРИ -->
+    <div class="filter-bar">
+        <button class="filter-btn active">Всі</button>
+        <button class="filter-btn">Відкриті</button>
+        <button class="filter-btn">Незабаром</button>
+        <button class="filter-btn">Завершені</button>
+    </div>
+
+    <!-- КАРТКИ ЗМАГАНЬ -->
+    <div class="section">
+        <div class="comp-grid">
+
+            <!-- Картка 1 -->
+            <div class="comp-card">
+                <div class="comp-card-header" style="background: #1BADE4;"> <span class="comp-badge badge-open">✓ Відкрита реєстрація</span>
+                    <h3>Весняний спринт 2025</h3>
+                    <p class="comp-card-header-sub">100м вільний стиль</p>
+                </div>
+                <div class="comp-card-body">
+                    <div class="comp-meta">
+                        <div class="comp-meta-row">
+                            <span><i class="fa-regular fa-calendar-days"></i> Дата</span>
+                            <span>15 травня 2025</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-users"></i> Учасники</span>
+                            <span>48 / 100</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-ruler-horizontal"></i> Дистанція</span>
+                            <span>100м</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-person-swimming"></i> Стиль</span>
+                            <span>Вільний</span>
+                        </div>
+                    </div>
+                    <button class="btn-sm">Зареєструватись</button>
+                </div>
+            </div>
+
+            <!-- Картка 2 -->
+            <div class="comp-card">
+                <div class="comp-card-header" style="background: #2d1b6b;">
+                    <span class="comp-badge badge-open">✓ Відкрита реєстрація</span>
+                    <h3>Кубок WaveTrack</h3>
+                    <p class="comp-card-header-sub">Комплексне плавання 200м</p>
+                </div>
+                <div class="comp-card-body">
+                    <div class="comp-meta">
+                        <div class="comp-meta-row">
+                            <span><i class="fa-regular fa-calendar-days"></i> Дата</span>
+                            <span>22 травня 2025</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-users"></i> Учасники</span>
+                            <span>31 / 64</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-ruler-horizontal"></i> Дистанція</span>
+                            <span>200м</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-person-swimming"></i> Стиль</span>
+                            <span>Комплекс</span>
+                        </div>
+                    </div>
+                    <button class="btn-sm">Зареєструватись</button>
+                </div>
+            </div>
+
+            <!-- Картка 3 -->
+            <div class="comp-card">
+                <div class="comp-card-header" style="background: #0e3a52;">
+                    <span class="comp-badge badge-open">✓ Відкрита реєстрація</span>
+                    <h3>Батерфляй Гран-Прі</h3>
+                    <p class="comp-card-header-sub">100м батерфляй</p>
+                </div>
+                <div class="comp-card-body">
+                    <div class="comp-meta">
+                        <div class="comp-meta-row">
+                            <span><i class="fa-regular fa-calendar-days"></i> Дата</span>
+                            <span>29 травня 2025</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-users"></i> Учасники</span>
+                            <span>19 / 40</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-ruler-horizontal"></i> Дистанція</span>
+                            <span>100м</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-person-swimming"></i> Стиль</span>
+                            <span>Батерфляй</span>
+                        </div>
+                    </div>
+                    <button class="btn-sm">Зареєструватись</button>
+                </div>
+            </div>
+
+            <!-- Картка 4 -->
+            <div class="comp-card">
+                <div class="comp-card-header" style="background: #3d1f00;">
+                    <span class="comp-badge badge-soon"><i class="fa-regular fa-clock"></i> Незабаром</span>
+                    <h3>Дитячий кубок</h3>
+                    <p class="comp-card-header-sub">До 16 років, 50м</p>
+                </div>
+                <div class="comp-card-body">
+                    <div class="comp-meta">
+                        <div class="comp-meta-row">
+                            <span><i class="fa-regular fa-calendar-days"></i> Дата</span>
+                            <span>20 червня 2025</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-users"></i> Учасники</span>
+                            <span>0 / 30</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-child-reaching"></i> Вік</span>
+                            <span>до 16 років</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-person-swimming"></i> Стиль</span>
+                            <span>Будь-який</span>
+                        </div>
+                    </div>
+                    <button class="btn-sm-disabled">Реєстрація відкриється 1 червня</button>
+                </div>
+            </div>
+            <!-- Картка 5 -->
+             <div class="comp-card">
+                <div class="comp-card-header" style="background: #1a4d1a;">
+                    <span class="comp-badge badge-soon"><i class="fa-regular fa-clock"></i> Незабаром</span>
+                    <h3>Літній марафон</h3>
+                    <p class="comp-card-header-sub">Довга дистанція 1500м</p>
+                </div>
+                <div class="comp-card-body">
+                    <div class="comp-meta">
+                        <div class="comp-meta-row">
+                            <span><i class="fa-regular fa-calendar-days"></i> Дата</span>
+                            <span>10 червня 2025</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-users"></i> Учасники</span>
+                            <span>0 / 50</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-ruler-horizontal"></i> Дистанція</span>
+                            <span>1500м</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-person-swimming"></i> Стиль</span>
+                            <span>Вільний</span>
+                        </div>
+                    </div>
+                    <button class="btn-sm-disabled">Реєстрація відкриється пізніше</button>
+                </div>
+            </div>
+            
+            <!-- Картка 6 -->
+            <div class="comp-card">
+                <div class="comp-card-header" style="background: #4a1a1a;">
+                    <span class="comp-badge badge-closed">✕ Завершено</span>
+                    <h3>Зимовий челендж</h3>
+                    <p class="comp-card-header-sub">50м на час</p>
+                </div>
+                <div class="comp-card-body">
+                    <div class="comp-meta">
+                        <div class="comp-meta-row">
+                            <span><i class="fa-regular fa-calendar-days"></i> Дата</span>
+                            <span>10 лютого 2025</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-users"></i> Учасники</span>
+                            <span>67 / 67</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-trophy"></i> Переможець</span>
+                            <span>Danylo B.</span>
+                        </div>
+                        <div class="comp-meta-row">
+                            <span><i class="fa-solid fa-stopwatch"></i> Рекорд</span>
+                            <span>00:28.4</span>
+                        </div>
+                    </div>
+                    <button class="btn-sm-outline">Переглянути результати</button>
+                </div>
+            </div>
+            
+
+        </div>
+    </div>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Про платформу</h4>
+                <p>WaveTrack — платформа для плавців.</p>
+                <p class="footer-copy">© 2026 WaveTrack</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навігація</h4>
+                <a href="index.html">Головна</a>
+                <a href="competitions.html">Змагання</a>
+                <a href="leaderboard.html">Лідерборд</a>
+                <a href="help.html">Допомога</a>
+            </div>
+            <div class="footer-col">
+                <h4>Користувачу</h4>
+                <a href="#">Вхід</a>
+                <a href="#">Реєстрація</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <a href="cdn-cgi/l/email-protection#7a13141c153a0d1b0c1f0e081b1911540f1b"><span class="__cf_email__" data-cfemail="553c3b333a1522342330212734363e7b2034">[email&#160;protected]</span></a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 WaveTrack. Всі права захищено.</div>
+    </footer>
+
+   <script>
+    const navBurger = document.getElementById('navBurger');
+    const navMobileMenu = document.getElementById('navMobileMenu');
+
+    navBurger.addEventListener('click', () => {
+        navMobileMenu.classList.toggle('open');
+        navBurger.classList.toggle('active');
+    });
+    const mobileLinks = navMobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navMobileMenu.classList.remove('open');
+            navBurger.classList.remove('active');
+        });
+    });
+    const filters = document.querySelectorAll('.filter-btn');
+    filters.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filters.forEach(f => f.classList.remove('active'));
+            btn.classList.add('active');
+        });
+    });
+    </script>
+</body>

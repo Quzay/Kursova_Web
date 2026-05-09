@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveTrack — Стилі плавання</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+    <link rel="stylesheet" href="../CSS/help.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav>
+        <a class="nav-logo" href="index.html">
+            <img src="../images/Ласт_icon.svg" alt="WaveTrack Logo" class="nav-icon">
+            <img src="../images/Ласт_text.svg" alt="WaveTrack" class="nav-text">
+        </a>
+        <div class="nav-links">
+            <a href="competitions.html">Змагання</a>
+            <a href="help.html" class="active">Допомога</a>
+            <a href="leaderboard.html">Таблиця лідерів</a>
+            <a href="profile.html">Профіль</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+        <button class="nav-burger" id="navBurger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- МОБІЛЬНЕ МЕНЮ -->
+    <div class="nav-mobile-menu" id="navMobileMenu">
+        <a href="index.html">Головна</a>
+        <a href="competitions.html">Змагання</a>
+        <a href="help.html" class="active">Допомога</a>
+        <a href="leaderboard.html">Таблиця лідерів</a>
+        <a href="profile.html">Профіль</a>
+        <div class="mobile-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="help-hero">
+        <div class="help-hero-content">
+            <h1>Стилі плавання</h1>
+            <p>Обери стиль — отримай техніку, поради і фото з правильним виконанням</p>
+        </div>
+        <div class="help-hero-waves">
+            <svg viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,40 C200,80 400,0 600,40 C800,80 1000,0 1200,40 L1200,80 L0,80 Z" fill="rgba(27,173,228,0.15)"/>
+                <path d="M0,55 C150,20 350,70 600,55 C850,40 1050,75 1200,55 L1200,80 L0,80 Z" fill="rgba(27,173,228,0.08)"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- ВИБІР СТИЛЮ -->
+    <div class="style-picker" id="stylePicker">
+        <button class="style-pick-btn active" data-style="freestyle">
+            <span class="pick-accent freestyle-accent"></span>
+            <span class="pick-emoji"><i class="fa-solid fa-person-swimming"></i></span>
+            <span class="pick-name">Кроль</span>
+            <span class="pick-sub">Вільний стиль</span>
+        </button>
+        <button class="style-pick-btn" data-style="butterfly">
+            <span class="pick-accent butterfly-accent"></span>
+            <span class="pick-emoji"><i class="fa-solid fa-bolt-lightning"></i></span>
+            <span class="pick-name">Батерфляй</span>
+            <span class="pick-sub">Метелик</span>
+        </button>
+        <button class="style-pick-btn" data-style="breaststroke">
+            <span class="pick-accent breaststroke-accent"></span>
+            <span class="pick-emoji"><i class="fa-solid fa-water"></i></span>
+            <span class="pick-name">Брас</span>
+            <span class="pick-sub">Жаб'ячий стиль</span>
+        </button>
+        <button class="style-pick-btn" data-style="backstroke">
+            <span class="pick-accent backstroke-accent"></span>
+            <span class="pick-emoji"><i class="fa-solid fa-circle-chevron-up"></i></span>
+            <span class="pick-name">Спина</span>
+            <span class="pick-sub">На спині</span>
+        </button>
+    </div>
+
+    <!-- ОСНОВНИЙ КОНТЕНТ -->
+    <div class="help-layout">
+
+        <!-- САЙДБАР -->
+        <div class="help-sidebar">
+            <div class="help-sidebar-title">Навігація</div>
+            <a href="#style-detail" class="help-cat active" id="sidebarStyles">🏊 Стилі плавання</a>
+            <a href="#faq" class="help-cat" id="sidebarFaq">❓ Часті питання</a>
+        </div>
+
+        <!-- КОНТЕНТ -->
+        <div class="help-main">
+
+            <!-- ДЕТАЛІ СТИЛЮ — заповнюється JS -->
+            <div id="style-detail" style="margin-bottom: 48px;">
+            </div>
+
+            <!-- FAQ -->
+            <div id="faq">
+                <h2 class="help-section-title">❓ Часті питання</h2>
+                <p class="help-section-sub">Відповіді на найпоширеніші запитання</p>
+
+                <div class="accordion">
+                    <div class="acc-item">
+                        <div class="acc-head" onclick="toggleAcc(this)">
+                            Як зареєструватись на змагання?<span>▼</span>
+                        </div>
+                        <div class="acc-body">
+                            Перейдіть на сторінку «Змагання», виберіть відкрите змагання та натисніть «Зареєструватись».
+                            Потрібен активний акаунт на платформі. Результати фіксуються автоматично після внесення тренування.
+                        </div>
+                    </div>
+                    <div class="acc-item">
+                        <div class="acc-head" onclick="toggleAcc(this)">
+                            Як рахуються очки в рейтингу?<span>▼</span>
+                        </div>
+                        <div class="acc-body">
+                            Очки нараховуються за кожне записане тренування (1 очко = 100м), за участь у змаганнях (+50 очок)
+                            та за перемоги (+100–300 очок залежно від місця). Щотижня нараховуються бонуси за серію тренувань.
+                        </div>
+                    </div>
+                    <div class="acc-item">
+                        <div class="acc-head" onclick="toggleAcc(this)">
+                            Чи можна змінити стиль після запису тренування?<span>▼</span>
+                        </div>
+                        <div class="acc-body">
+                            Так, протягом 24 годин після запису ви можете відредагувати будь-які параметри тренування
+                            у своєму профілі в розділі «Тренування». Після 24 годин редагування недоступне.
+                        </div>
+                    </div>
+                    <div class="acc-item">
+                        <div class="acc-head" onclick="toggleAcc(this)">
+                            Як скинути пароль?<span>▼</span>
+                        </div>
+                        <div class="acc-body">
+                            На сторінці входу натисніть «Забули пароль?», введіть вашу електронну адресу та перевірте пошту.
+                            Листа зі скиданням надходить протягом 1–2 хвилин. Перевірте папку «Спам», якщо не бачите листа.
+                        </div>
+                    </div>
+                    <div class="acc-item">
+                        <div class="acc-head" onclick="toggleAcc(this)">
+                            Який стиль плавання найкращий для початківців?<span>▼</span>
+                        </div>
+                        <div class="acc-body">
+                            Для початківців найкраще підходять брас і вільний стиль (кроль). Брас легший технічно і дозволяє
+                            тримати голову над водою. Кроль є базовим стилем для подальшого розвитку швидкості.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Про платформу</h4>
+                <p>WaveTrack — платформа для плавців.</p>
+                <p class="footer-copy">© 2026 WaveTrack</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навігація</h4>
+                <a href="index.html">Головна</a>
+                <a href="competitions.html">Змагання</a>
+                <a href="leaderboard.html">Лідерборд</a>
+                <a href="help.html">Допомога</a>
+            </div>
+            <div class="footer-col">
+                <h4>Користувачу</h4>
+                <a href="#">Вхід</a>
+                <a href="#">Реєстрація</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <a href="mailto:hello@wavetrack.ua">hello@wavetrack.ua</a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 WaveTrack. Всі права захищено.</div>
+    </footer>
+
+    <script>
+    /* ── Навігація ── */
+    const navBurger = document.getElementById('navBurger');
+    const navMobileMenu = document.getElementById('navMobileMenu');
+    navBurger.addEventListener('click', () => {
+        navMobileMenu.classList.toggle('open');
+        navBurger.classList.toggle('active');
+    });
+    navMobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navMobileMenu.classList.remove('open');
+            navBurger.classList.remove('active');
+        });
+    });
+
+    /* ── FAQ акордеон ── */
+    function toggleAcc(head) {
+        const body = head.nextElementSibling;
+        const arrow = head.querySelector('span');
+        body.classList.toggle('open');
+        arrow.textContent = body.classList.contains('open') ? '▲' : '▼';
+    }
+
+    /* ── Дані стилів ── */
+    const STYLES = {
+        freestyle: {
+            name: 'Вільний стиль (Кроль)',
+            subtitle: 'Найшвидший і найефективніший стиль',
+            gradient: 'linear-gradient(135deg, #0e3a52 0%, #1BADE4 100%)',
+            accentColor: '#1BADE4',
+            tags: ['Швидкість', 'Початківці', 'Витривалість', 'Довгі дистанції'],
+            description: 'Кроль — основа сучасного спортивного плавання. Плавець лежить горизонтально на животі, руки виконують почергові гребки над і під водою, тіло злегка повертається на бік синхронно з гребками для більш ефективного вдиху. Ноги безперервно б\'ють вертикально у швидкому темпі. Це найпопулярніший стиль серед усіх рівнів — від початківців до олімпійців.',
+            steps: [
+                { title: 'Положення тіла', desc: 'Тіло горизонтальне, злегка нахилене. Голова опущена вниз, погляд на дно. Стегна на поверхні — не тоніть!' },
+                { title: 'Гребок рукою', desc: 'Вхід руки у воду перед головою, розтягніться вперед. Гребок — від стегна до плеча. Рука виходить з води біля стегна.' },
+                { title: 'Удар ногами', desc: 'Ноги б\'ють від стегна, а не від коліна. Амплітуда невелика — 30–40 см. 6 ударів на 2 гребки — класичний ритм.' },
+                { title: 'Дихання', desc: 'Голова повертається набік при гребку, не піднімається вгору. Вдих — через рот, видих — у воду через ніс або рот.' },
+                { title: 'Поворот', desc: 'Торкніться стінки будь-якою частиною тіла, зробіть сальто-поворот і відштовхніться ногами. Обтічна стріла під водою.' },
+            ],
+            photos: [
+                { url: 'https://plus.unsplash.com/premium_photo-1664475361436-e37f6f2ba407?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', caption: 'Гребок і поворот тіла' },
+                { url: 'https://plus.unsplash.com/premium_photo-1661855484909-b76b427d0f9b?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', caption: 'Правильне положення тіла' },
+                { url: 'https://images.unsplash.com/photo-1519315901367-f34ff9154487?auto=format&fit=crop&w=700&q=80', caption: 'Ритм і темп' },
+            ],
+            mistakes: [
+                'Піднімати голову замість повороту при вдиху — це гальмує',
+                'Ноги тонуть через напружені стопи — тримайте їх розслабленими',
+                'Занадто широкий вхід руки — заходьте чітко перед плечем',
+                'Короткий гребок — дотягуйте руку до стегна',
+            ],
+            difficulty: 2,
+            speed: 5,
+            energy: 3,
+        },
+        butterfly: {
+            name: 'Батерфляй',
+            subtitle: 'Найскладніший і найвидовищніший стиль',
+            gradient: 'linear-gradient(135deg, #4a1a1a 0%, #ef4444 100%)',
+            accentColor: '#ef4444',
+            tags: ['Сила', 'Досвідченим', 'Техніка', 'Координація'],
+            description: 'Батерфляй — стиль для тих, хто вже освоїв базу. Обидві руки одночасно рухаються вперед над водою і виконують симетричний гребок. Тіло здійснює хвилеподібні рухи від грудей до стоп, ноги б\'ють дельфіном синхронно. Потребує відмінної координації, сили грудей і плечей, але результат — приголомшливий.',
+            steps: [
+                { title: 'Хвиля тілом', desc: 'Рух починається від грудей і проходить через таз до ніг. Не "черв\'як", а плавна хвиля — уявіть дельфіна.' },
+                { title: 'Одночасний гребок', desc: 'Обидві руки заходять у воду на ширині плечей. Широкий захват, потужний гребок під тілом, вихід біля стегон.' },
+                { title: 'Дельфін-удар', desc: 'Два удари ногами на один цикл рук. Перший (сильніший) — при вході рук, другий — при виході. Ноги разом завжди.' },
+                { title: 'Дихання', desc: 'Голова виходить вперед-вгору при завершенні гребку. Вдих швидкий, голова одразу назад у воду. Дихайте через раз.' },
+                { title: 'Ритм і темп', desc: 'Батерфляй — це ритм. Відчуйте 1-2-гребок як єдину фразу. Занадто швидкий темп без координації = повна зупинка.' },
+            ],
+            photos: [
+                { url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjuRTBsP-2ssIZE2K56dhg_tTeEfYmmm77Pw&s', caption: 'Вихід рук з води' },
+                { url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF111HjQovFt7RAgcRlLmq0WZjSJdM-pfIIg&s', caption: 'Хвилеподібний рух тіла' },
+                { url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGQZ2IyzV8h9m1YoP_azYg1FVc9ZCZ7yn4Bw&s', caption: 'Синхронний гребок' },
+            ],
+            mistakes: [
+                'Рухати ногами поперемінно — вони мають бути ЗАВЖДИ разом',
+                'Піднімати голову надто рано або пізно — порушує хвилю тіла',
+                'Забувати про другий удар ногами — ритм розсипається',
+                'Напружувати плечі — гребок має бути потужним, але плавним',
+            ],
+            difficulty: 5,
+            speed: 4,
+            energy: 5,
+        },
+        breaststroke: {
+            name: 'Брас',
+            subtitle: 'Найпопулярніший і найдоступніший стиль',
+            gradient: 'linear-gradient(135deg, #1a4d1a 0%, #22c55e 100%)',
+            accentColor: '#22c55e',
+            tags: ['Спокійний', 'Всі рівні', 'Реабілітація', 'Постава'],
+            description: 'Брас — найстаріший стиль плавання і улюблець любителів. Руки та ноги рухаються симетрично відносно центральної осі тіла. Ноги виконують характерний "жаб\'ячий" удар — колінами в сторони, стопами назад і в сторони. Найповільніший із чотирьох стилів, але ідеальний для тривалого плавання, відпочинку та реабілітації спини.',
+            steps: [
+                { title: 'Положення тіла', desc: 'Тіло горизонтальне, голова занурена між гребками. Стегна піднімаються до поверхні — не провалюйте таз вниз.' },
+                { title: 'Гребок руками', desc: 'Руки розходяться в сторони ширше плечей, потім різко підтягуються під груди. Лікті вгору при підтягуванні, не в сторони.' },
+                { title: 'Жаб\'ячий удар', desc: 'Підтягніть коліна до живота, стопи — "лопаткою" назовні. Різкий поштовх ногами в сторони і назад. Ноги з\'єднуються разом.' },
+                { title: 'Дихання', desc: 'Підніміть голову при гребку руками — вдих. Голова занурюється разом з поштовхом ногами — видих у воду. Ритм: гребок-вдих-поштовх-видих.' },
+                { title: 'Ковзання', desc: 'Між циклами є пауза — фаза ковзання! Витягнутися стрілою і ковзати. Це унікально для брасу і заощаджує енергію.' },
+            ],
+            photos: [
+                { url: 'https://plus.unsplash.com/premium_photo-1663090048776-d578c631044a?q=80&w=1185&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', caption: 'Жаб\'ячий удар ногами' },
+                { url: 'https://plus.unsplash.com/premium_photo-1661870272282-b94006247d21?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YnJlYXN0c3Ryb2tlfGVufDB8fDB8fHww', caption: 'Гребок і підйом голови' },
+                { url: 'https://plus.unsplash.com/premium_photo-1701030722663-29bbaf02173f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', caption: 'Фаза ковзання' },
+            ],
+            mistakes: [
+                'Розводити коліна ширше за стопи — втрачаєте всю тягу',
+                'Не використовувати фазу ковзання — це марнотратство енергії',
+                'Виносити руки вперед над водою — повертайте під водою',
+                'Піднімати голову занадто高 — тягне тіло вниз і гальмує',
+            ],
+            difficulty: 2,
+            speed: 2,
+            energy: 2,
+        },
+        backstroke: {
+            name: 'Плавання на спині',
+            subtitle: 'Єдиний стиль, де ви дивитесь у небо',
+            gradient: 'linear-gradient(135deg, #2d1b6b 0%, #8b5cf6 100%)',
+            accentColor: '#8b5cf6',
+            tags: ['Постава', 'Розслаблення', 'М\'язи спини', 'Дихання'],
+            description: 'Плавання на спині — технічно схоже на кроль, але виконується в перевернутому положенні. Плавець лежить на спині, руки почергово виконують гребки, ноги б\'ють безперервно. Головна перевага — вільне дихання в будь-який момент без координації з рухами. Чудово зміцнює м\'язи спини, плечей і сідниць.',
+            steps: [
+                { title: 'Положення тіла', desc: 'Тіло горизонтальне на поверхні. Вуха у воді, погляд вертикально вгору. Таз не провалюється — уявіть, що лежите на матраці.' },
+                { title: 'Гребок рукою', desc: 'Рука заходить у воду мізинцем вниз, прямо за головою. Гребок вздовж тіла до стегна. Рука виходить з води великим пальцем вгору.' },
+                { title: 'Ротація тіла', desc: 'При кожному гребку тіло повертається на 30–45°. Це збільшує довжину гребка і задіює м\'язи спини — не лежіть плоско!' },
+                { title: 'Удар ногами', desc: 'Ідентичний кролю — від стегна, стопи розслаблені. Амплітуда невелика. Стегна залишаються близько до поверхні.' },
+                { title: 'Орієнтування', desc: 'Рахуйте гребки від борту до поворотного прапора. Стандартно 5–7 гребків від прапора до стінки. Привчіться до свого ритму.' },
+            ],
+            photos: [
+                { url: 'https://plus.unsplash.com/premium_photo-1719501573408-44c79f26b9cf?q=80&w=1633&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', caption: 'Положення тіла на воді' },
+                { url: 'https://media.istockphoto.com/id/173867682/photo/young-girl-backstroke-swimmer-in-race.webp?a=1&b=1&s=612x612&w=0&k=20&c=iE2CTtmSRw2a2L5NK81Ok4iWvjmTMabdKl47bHqi3PU=', caption: 'Гребок і ротація' },
+                { url: 'https://plus.unsplash.com/premium_photo-1661871676823-21f3d20b52fd?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', caption: 'Вхід руки у воду' },
+            ],
+            mistakes: [
+                'Піднімати голову — одразу тонуть ноги. Голова нерухомо, вуха у воді',
+                'Рука заходить через середину — ввійдіть прямо за плечем',
+                'Плескання рукою по воді при виході — виходьте великим пальцем вгору',
+                'Зігнуті коліна при ударах — тягнуть вас донизу',
+            ],
+            difficulty: 3,
+            speed: 3,
+            energy: 3,
+        },
+    };
+
+    /* ── Рендер деталей стилю ── */
+    function renderStyle(styleKey) {
+        const s = STYLES[styleKey];
+        const container = document.getElementById('style-detail');
+
+        // Stat bar helper
+        function statBar(value, color) {
+            let dots = '';
+            for (let i = 1; i <= 5; i++) {
+                dots += `<span class="stat-dot ${i <= value ? 'filled' : ''}" style="${i <= value ? `background:${color}` : ''}"></span>`;
+            }
+            return dots;
+        }
+
+        container.innerHTML = `
+            <div class="sd-header" style="background: ${s.gradient};">
+                <div class="sd-header-inner">
+                    <div>
+                        <h2 class="sd-title">${s.name}</h2>
+                        <p class="sd-subtitle">${s.subtitle}</p>
+                        <div class="sd-tags">
+                            ${s.tags.map(t => `<span class="style-tag">${t}</span>`).join('')}
+                        </div>
+                    </div>
+                    <div class="sd-stats">
+                        <div class="sd-stat">
+                            <span class="sd-stat-label">Складність</span>
+                            <div class="stat-dots">${statBar(s.difficulty, s.accentColor)}</div>
+                        </div>
+                        <div class="sd-stat">
+                            <span class="sd-stat-label">Швидкість</span>
+                            <div class="stat-dots">${statBar(s.speed, s.accentColor)}</div>
+                        </div>
+                        <div class="sd-stat">
+                            <span class="sd-stat-label">Енерговитрати</span>
+                            <div class="stat-dots">${statBar(s.energy, s.accentColor)}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sd-body">
+                <p class="sd-description">${s.description}</p>
+
+                <!-- ТЕХНІКА -->
+                <div class="sd-section">
+                    <h3 class="sd-section-title" style="color:${s.accentColor}"><i class="fa-solid fa-screwdriver-wrench"></i> Техніка виконання</h3>
+                    <div class="technique-steps">
+                        ${s.steps.map((step, i) => `
+                            <div class="tech-step">
+                                <div class="tech-step-num" style="background:${s.accentColor}">${i + 1}</div>
+                                <div class="tech-step-content">
+                                    <h4>${step.title}</h4>
+                                    <p>${step.desc}</p>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- ФОТО -->
+                <div class="sd-section">
+                    <h3 class="sd-section-title" style="color:${s.accentColor}"><i class="fa-solid fa-camera-retro"></i> Техніка на фото</h3>
+                    <div class="technique-photos">
+                        ${s.photos.map(photo => `
+                            <div class="tech-photo">
+                                <img src="${photo.url}" alt="${photo.caption}" loading="lazy">
+                                <p>${photo.caption}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- ПОМИЛКИ -->
+                <div class="sd-section">
+                    <h3 class="sd-section-title" style="color:${s.accentColor}"><i class="fa-solid fa-triangle-exclamation"></i> Типові помилки</h3>
+                    <div class="mistakes-list">
+                        ${s.mistakes.map(m => `
+                            <div class="mistake-item">
+                                <span class="mistake-icon" style="color:${s.accentColor}">✕</span>
+                                <span>${m}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            </div>
+        `;
+
+        // Анімація появи
+        container.style.opacity = '0';
+        container.style.transform = 'translateY(12px)';
+        requestAnimationFrame(() => {
+            container.style.transition = 'opacity 0.35s ease, transform 0.35s ease';
+            container.style.opacity = '1';
+            container.style.transform = 'translateY(0)';
+        });
+    }
+
+    /* ── Вибір стилю ── */
+    let currentStyle = 'freestyle';
+    renderStyle(currentStyle);
+
+    document.querySelectorAll('.style-pick-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.style-pick-btn').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            currentStyle = this.dataset.style;
+            renderStyle(currentStyle);
+            // Плавно прокрутити до деталей на мобільному
+            if (window.innerWidth < 768) {
+                document.getElementById('style-detail').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    </script>
+
+</body>
+</html>

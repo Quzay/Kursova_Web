@@ -1,0 +1,309 @@
+/* leaderboard.css — стилі тільки для сторінки лідерборду */
+
+/* ── Hero ── */
+
+.lb-hero {
+    background: linear-gradient(135deg, #0D2D3A 0%, #1A4A5E 100%);
+    padding: 48px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.lb-hero-icon {
+    margin-right: 16px;
+}
+
+.lb-hero h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    gap: 50px;
+}
+
+.fa-trophy {
+    background: linear-gradient(45deg, #ffd700, #ff8c00);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.lb-hero p {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ── Вкладки ── */
+
+.lb-tabs {
+    display: flex;
+    gap: 0;
+    padding: 24px 48px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.lb-tab {
+    padding: 12px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: all 0.2s;
+    color: #6b7280;
+}
+
+.lb-tab.active {
+    color: #1BADE4;
+    border-bottom-color: #1BADE4;
+}
+
+/* ── Контент ── */
+
+.lb-content {
+    padding: 32px 48px;
+}
+
+/* ── Топ-3 подіум ── */
+
+.top3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.top3-card {
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+.top3-card.gold {
+    border-color: #f59e0b;
+    background: #fffbeb;
+}
+
+.top3-medal {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.top3-medal i {
+    font-size: 32px;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.top3-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    margin: 0 auto 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.top3-name {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.top3-score {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1BADE4;
+}
+
+.top3-label {
+    font-size: 11px;
+    color: #6b7280;
+}
+
+/* ── Повна таблиця ── */
+
+.lb-full-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.lb-full-table th {
+    text-align: left;
+    font-size: 12px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-bottom: 2px solid #e5e7eb;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.lb-full-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.lb-full-table tr:hover td {
+    background: #f5f7f9;
+}
+
+/* ── Бейджі рангів ── */
+
+.rank-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.rank-1 {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.rank-2 {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.rank-3 {
+    background: #fef2e4;
+    color: #9a3412;
+}
+
+.rank-other {
+    background: #f5f7f9;
+    color: #6b7280;
+}
+
+/* ── Аватари плавців ── */
+
+.swimmer-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.swimmer-av {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.score-cell {
+    font-weight: 700;
+    color: #1BADE4;
+    font-size: 16px;
+}
+
+.change-up {
+    color: #16a34a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.change-down {
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ============================================================
+   ПЛАНШЕТ — до 1024px
+   ============================================================ */
+
+@media (max-width: 1024px) {
+    .lb-content {
+        padding: 24px;
+    }
+
+    .lb-tabs {
+        padding: 16px 24px 0;
+        overflow-x: auto;
+    }
+}
+
+/* ============================================================
+   МОБІЛЬНИЙ — до 768px
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .lb-hero {
+        padding: 32px 16px;
+    }
+
+    .lb-hero h1 {
+        font-size: 24px;
+    }
+
+    .lb-tabs {
+        padding: 12px 16px 0;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    .lb-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .lb-tab {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .lb-content {
+        padding: 16px;
+    }
+
+    .top3 {
+        gap: 10px;
+    }
+
+    .top3-card {
+        padding: 16px 10px;
+    }
+
+    .top3-score {
+        font-size: 18px;
+    }
+
+    .lb-full-table th:nth-child(3),
+    .lb-full-table td:nth-child(3),
+    .lb-full-table th:nth-child(4),
+    .lb-full-table td:nth-child(4),
+    .lb-full-table th:nth-child(5),
+    .lb-full-table td:nth-child(5) {
+        display: none;
+    }
+
+    .lb-full-table th,
+    .lb-full-table td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top3 {
+        grid-template-columns: 1fr;
+        max-width: 260px;
+        margin: 0 auto 24px;
+    }
+}

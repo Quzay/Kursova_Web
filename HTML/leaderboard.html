@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveTrack — Таблиця лідерів</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+    <link rel="stylesheet" href="../CSS/leaderboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav>
+        <a class="nav-logo" href="index.html">
+            <img src="../images/Ласт_icon.svg" alt="WaveTrack Logo" class="nav-icon">
+            <img src="../images/Ласт_text.svg" alt="WaveTrack" class="nav-text">
+        </a>
+        <div class="nav-links">
+            <a href="competitions.html">Змагання</a>
+            <a href="help.html">Допомога</a>
+            <a href="leaderboard.html" class="active">Таблиця лідерів</a>
+            <a href="profile.html">Профіль</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+        <!-- ГАМБУРГЕР -->
+        <button class="nav-burger" id="navBurger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- МОБІЛЬНЕ МЕНЮ -->
+    <div class="nav-mobile-menu" id="navMobileMenu">
+        <a href="index.html">Головна</a>
+        <a href="competitions.html">Змагання</a>
+        <a href="help.html">Допомога</a>
+        <a href="leaderboard.html" class="active">Таблиця лідерів</a>
+        <a href="profile.html">Профіль</a>
+        <div class="mobile-actions">
+            <button class="btn-outline">Увійти</button>
+            <button class="btn-primary">Зареєструватись</button>
+        </div>
+    </div>
+
+
+    <!-- HERO -->
+    <div class="lb-hero">
+        <h1><i class="fa-solid fa-trophy lb-hero-icon"></i>Таблиця лідерів</h1>
+        <p>Рейтинг найкращих плавців платформи WaveTrack</p>
+    </div>
+
+    <!-- ВКЛАДКИ -->
+    <div class="lb-tabs">
+        <div class="lb-tab active">Загальний</div>
+        <div class="lb-tab">Цього тижня</div>
+        <div class="lb-tab">Цього місяця</div>
+        <div class="lb-tab">Вільний стиль</div>
+    </div>
+
+    <!-- ВМІСТ ЛІДЕРБОРДУ -->
+    <div class="lb-content">
+
+        <!-- ТОП-3 ПОДІУМ -->
+        <div class="top3">
+
+            <div class="top3-card">
+                <div class="top3-medal"><img src ="../images/lb-top3-second-medalsvg.svg" alt="Silver Medal"></div>
+                <div class="top3-avatar" style="background: #94a3b8;">AN</div>
+                <div class="top3-name">Andrii N.</div>
+                <div class="top3-score">874</div>
+                <div class="top3-label">очки</div>
+            </div>
+
+            <div class="top3-card gold">
+                <div class="top3-medal"><img src="../images/lb-top3-first-medal.svg" alt="Gold Medal"></div>
+                <div class="top3-avatar" style="background: #1BADE4;">DB</div>
+                <div class="top3-name">Danylo B.</div>
+                <div class="top3-score">940</div>
+                <div class="top3-label">очки</div>
+            </div>
+
+            <div class="top3-card">
+                <div class="top3-medal"><img src="../images/lb-top3-last-medal.svg" alt="Bronze Medal"></div>
+
+                <div class="top3-avatar" style="background: #d97706;">IH</div>
+                <div class="top3-name">Ihor H.</div>
+                <div class="top3-score">740</div>
+                <div class="top3-label">очки</div>
+            </div>
+
+        </div>
+
+        <!-- ПОВНА ТАБЛИЦЯ -->
+        <table class="lb-full-table">
+            <thead>
+                <tr>
+                    <th style="width: 60px;">#</th>
+                    <th>Плавець</th>
+                    <th>Місто</th>
+                    <th>Тренувань</th>
+                    <th>Дистанція</th>
+                    <th>Очки</th>
+                    <th>Зміна</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td><span class="rank-badge rank-1">1</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #1BADE4;">DB</div>
+                            Danylo Bukharov
+                        </div>
+                    </td>
+                    <td>Львів</td>
+                    <td>47</td>
+                    <td>38.2 км</td>
+                    <td class="score-cell">940</td>
+                    <td><span class="change-up">↑ +12</span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-2">2</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #94a3b8;">AN</div>
+                            Andrii Nesterenko
+                        </div>
+                    </td>
+                    <td>Київ</td>
+                    <td>39</td>
+                    <td>32.1 км</td>
+                    <td class="score-cell">874</td>
+                    <td><span class="change-down">↓ -3</span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-3">3</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #d97706;">IH</div>
+                            Ihor Honchar
+                        </div>
+                    </td>
+                    <td>Харків</td>
+                    <td>35</td>
+                    <td>28.7 км</td>
+                    <td class="score-cell">740</td>
+                    <td><span class="change-up">↑ +5</span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-other">4</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #7c3aed;">OS</div>
+                            Olena Savchenko
+                        </div>
+                    </td>
+                    <td>Одеса</td>
+                    <td>30</td>
+                    <td>24.0 км</td>
+                    <td class="score-cell">695</td>
+                    <td><span class="change-up">↑ +8</span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-other">5</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #059669;">DM</div>
+                            Dmytro Moroz
+                        </div>
+                    </td>
+                    <td>Дніпро</td>
+                    <td>28</td>
+                    <td>22.5 км</td>
+                    <td class="score-cell">648</td>
+                    <td><span class="change-down">↓ -1</span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-other">6</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #dc2626;">VP</div>
+                            Vira Petrenko
+                        </div>
+                    </td>
+                    <td>Запоріжжя</td>
+                    <td>25</td>
+                    <td>20.1 км</td>
+                    <td class="score-cell">610</td>
+                    <td><span class="change-up">↑ +2</span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-other">7</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #0891b2;">MB</div>
+                            Mykola Bondar
+                        </div>
+                    </td>
+                    <td>Львів</td>
+                    <td>22</td>
+                    <td>18.3 км</td>
+                    <td class="score-cell">572</td>
+                    <td>—</td>
+                </tr>
+
+                <tr>
+                    <td><span class="rank-badge rank-other">8</span></td>
+                    <td>
+                        <div class="swimmer-cell">
+                            <div class="swimmer-av" style="background: #b45309;">NK</div>
+                            Nadiia Kravets
+                        </div>
+                    </td>
+                    <td>Вінниця</td>
+                    <td>20</td>
+                    <td>16.0 км</td>
+                    <td class="score-cell">534</td>
+                    <td><span class="change-up">↑ +14</span></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Про платформу</h4>
+                <p>WaveTrack — платформа для плавців.</p>
+                <p class="footer-copy">© 2026 WaveTrack</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навігація</h4>
+                <a href="index.html">Головна</a>
+                <a href="competitions.html">Змагання</a>
+                <a href="leaderboard.html">Лідерборд</a>
+                <a href="help.html">Допомога</a>
+            </div>
+            <div class="footer-col">
+                <h4>Користувачу</h4>
+                <a href="#">Вхід</a>
+                <a href="#">Реєстрація</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <a href="/cdn-cgi/l/email-protection#d3babdb5bc93a4b2a5b6a7a1b2b0b8fda6b2"><span class="__cf_email__" data-cfemail="7811161e17380f190e1d0c0a191b13560d19">[email&#160;protected]</span></a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 WaveTrack. Всі права захищено.</div>
+    </footer>
+    <script>
+    const navBurger = document.getElementById('navBurger');
+    const navMobileMenu = document.getElementById('navMobileMenu');
+
+    navBurger.addEventListener('click', () => {
+        navMobileMenu.classList.toggle('open');
+        navBurger.classList.toggle('active');
+    });
+    const mobileLinks = navMobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navMobileMenu.classList.remove('open');
+            navBurger.classList.remove('active');
+        });
+    });
+    </script>
+</body>
